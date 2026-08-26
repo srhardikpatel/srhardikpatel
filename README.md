@@ -138,22 +138,25 @@ GitHub Actions
 
 ## ☸️ Kubernetes Cluster on AWS with kubeadm
 
-**AWS • EC2 • Kubernetes • kubeadm • Linux**
+**AWS • EC2 • Kubernetes • kubeadm • containerd • Calico • Linux**
 
-Building and administering a Kubernetes cluster on AWS EC2 using **kubeadm** to strengthen hands-on understanding of Kubernetes cluster architecture, networking, node administration, and troubleshooting.
+Built and configured a multi-node Kubernetes cluster on AWS EC2 using kubeadm to gain hands-on experience with Kubernetes cluster architecture, networking, node administration, and troubleshooting.
 
-### Areas Covered
+### Key Features
 
-* AWS infrastructure for Kubernetes nodes
-* Kubernetes control plane and worker nodes
-* kubeadm cluster bootstrap
-* Linux configuration
-* Container runtime configuration
-* Kubernetes networking
-* Cluster troubleshooting
-* Node and workload administration
+- Kubernetes control plane and worker nodes on AWS EC2
+- kubeadm-based cluster bootstrap
+- containerd container runtime
+- Calico CNI for pod networking
+- Kubernetes networking and system configuration
+- Worker node cluster joining
+- Cluster health and node verification
+- Sample application deployment using Kubernetes
+- Linux and Kubernetes troubleshooting
 
-➡️ **Repository:** [Kubeadm-Installation](https://github.com/srhardikpatel/Kubeadm-Installation)
+📖 **Documentation:** [Kubeadm Installation Guide](https://srhardikpatel.github.io/Kubeadm-Installation/)
+
+💻 **Source Code:** [Kubeadm-Installation](https://github.com/srhardikpatel/Kubeadm-Installation)
 
 ---
 
