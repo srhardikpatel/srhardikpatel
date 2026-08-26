@@ -48,37 +48,44 @@ Designed and implemented a secure CI/CD workflow integrating **Jenkins with Hash
 
 The pipeline dynamically obtains **short-lived AWS credentials** during execution, eliminating the need to store long-lived AWS access keys in Jenkins configuration or source control.
 
-### Key Features
-
-* Jenkins integration with HashiCorp Vault
-* AWS IAM-based Vault authentication
-* Dynamic, short-lived AWS credentials
-* Terraform-managed IAM roles and policies
-* Infrastructure as Code
-* Least-privilege access
-* Secure CI/CD secret delivery
-
-### Architecture
+### 🏗️ Architecture
 
 ```text
 Developer / Git
-      │
-      ▼
-   Jenkins
-      │
-      │ AWS IAM Authentication
-      ▼
-HashiCorp Vault
-      │
-      │ Dynamic / Short-Lived Credentials
-      ▼
-AWS Secrets Engine
-      │
-      ▼
-     AWS
+       │
+       ▼
+    Jenkins
+       │
+       │ AWS IAM Authentication
+       ▼
+ HashiCorp Vault
+       │
+       │ AWS Secrets Engine
+       ▼
+Short-Lived AWS Credentials
+       │
+       ▼
+   Terraform
+       │
+       ▼
+      AWS
 ```
 
-➡️ **Repository:** [HashiCorp-Vault-With-Jenkins](https://github.com/srhardikpatel/HashiCorp-Vault-With-Jenkins)
+### Key Features
+
+- Kubernetes control plane and worker nodes on AWS EC2
+- kubeadm-based cluster bootstrap
+- containerd container runtime
+- Calico CNI for pod networking
+- Worker node cluster joining
+- Kubernetes networking and system configuration
+- Cluster health and node verification
+- Sample application deployment
+- Linux and Kubernetes troubleshooting
+
+📖 **[View Project Documentation](https://srhardikpatel.github.io/Kubeadm-Installation/)**
+
+💻 **[View Source Code](https://github.com/srhardikpatel/Kubeadm-Installation)**
 
 ---
 
